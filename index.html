@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Home - Flight Booking</title>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <h2>✈️ Flight Booking</h2>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="flights.html">Flights</a>
+    <a href="dashboard.html">Dashboard</a>
+  </nav>
+</header>
+
+<section class="hero">
+
+  <h1>Book Your Flight</h1>
+
+  <div class="search-box">
+
+    <input type="text" id="from" placeholder="From">
+    <input type="text" id="to" placeholder="To">
+    <input type="date" id="date">
+
+    <button onclick="searchFlights()">Search</button>
+
+  </div>
+
+  <p id="msg"></p>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

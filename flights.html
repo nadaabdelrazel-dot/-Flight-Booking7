@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Flights</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <h2>Available Flights</h2>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="flights.html">Flights</a>
+    <a href="dashboard.html">Dashboard</a>
+  </nav>
+</header>
+
+<section class="flights">
+
+  <div class="card">
+    <h3>Cairo → Dubai</h3>
+    <p>Date: 20-05-2026</p>
+    <p>Price: $300</p>
+    <button onclick="bookFlight('Cairo','Dubai','2026-05-20',300)">Book</button>
+  </div>
+
+  <div class="card">
+    <h3>Cairo → Paris</h3>
+    <p>Date: 22-05-2026</p>
+    <p>Price: $500</p>
+    <button onclick="bookFlight('Cairo','Paris','2026-05-22',500)">Book</button>
+  </div>
+
+  <div class="card">
+    <h3>Alex → Istanbul</h3>
+    <p>Date: 25-05-2026</p>
+    <p>Price: $200</p>
+    <button onclick="bookFlight('Alex','Istanbul','2026-05-25',200)">Book</button>
+  </div>
+
+ 
+  <div class="card">
+    <h3>Cairo → London</h3>
+    <p>Date: 28-05-2026</p>
+    <p>Price: $450</p>
+    <button onclick="bookFlight('Cairo','London','2026-05-28',450)">Book</button>
+  </div>
+
+  <div class="card">
+    <h3>Alex → Rome</h3>
+    <p>Date: 30-05-2026</p>
+    <p>Price: $350</p>
+    <button onclick="bookFlight('Alex','Rome','2026-05-30',350)">Book</button>
+  </div>
+
+  <div class="card">
+    <h3>Cairo → New York</h3>
+    <p>Date: 02-06-2026</p>
+    <p>Price: $800</p>
+    <button onclick="bookFlight('Cairo','New York','2026-06-02',800)">Book</button>
+  </div>
+
+</section>
+
+<p id="msg"></p>
+
+<script src="script.js"></script>
+</body>
+</html>
